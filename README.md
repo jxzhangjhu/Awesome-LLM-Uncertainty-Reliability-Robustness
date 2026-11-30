@@ -1194,6 +1194,11 @@ ICLR 2025. [[Paper](https://openreview.net/pdf?id=txoJvjfI9w)][[Github](https://
 arXiv 2025. [[Paper](https://arxiv.org/abs/2501.18280)] \
 23 Jan 2025
 
+**Adversarial Math Word Problem Generation** \
+*Roy Xie, Chengxuan Huang, Junlin Wang, Bhuwan Dhingra* \
+EMNLP 2024 Findings. [[Paper](https://aclanthology.org/2024.findings-emnlp.292/)][[arXiv](https://arxiv.org/abs/2402.17916)][[Github](https://github.com/ruoyuxie/adversarial_mwps_generation)] \
+27 Feb 2024
+
 **Adversarial Attacks on LLMs** \
 *Lilian Weng*
 [[Blog](https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/)] \
