@@ -1189,6 +1189,11 @@ arXiv 2026. [[Paper](https://arxiv.org/abs/2603.23509)][[Github](https://github.
 ICLR 2025. [[Paper](https://openreview.net/pdf?id=txoJvjfI9w)][[Github](https://github.com/ChanLiang/PEARL)] \
 27 Feb 2025
 
+**UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models** \
+*Huawei Lin, Yingjie Lao, Tony Geng, Tan Yu, Weijie Zhao* \
+Findings of AACL-IJCNLP 2026. [[Paper](https://arxiv.org/abs/2502.13141)][[Github](https://github.com/huawei-lin/UniGuardian)] \
+18 Feb 2025
+
 **Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models** \
 *Haoyu Liang, Youran Sun, Yunfeng Cai, Jun Zhu, Bo Zhang* \
 arXiv 2025. [[Paper](https://arxiv.org/abs/2501.18280)] \
