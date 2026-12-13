@@ -176,6 +176,12 @@ COLLING 2022. [[Website](https://sites.google.com/view/uncertainty-nlp)]
 
 ## Evaluation & Survey
 
+**A Taxonomy of Epistemic Failure Modes in Large Language Models** \
+*Rolando Bosch* \
+Defines seven recurring failure modes in evidence handling, confidence, and instruction following, with examples from controlled LLM experiments. \
+Preprint 2026. [[Paper](https://doi.org/10.5281/zenodo.19042468)] \
+15 Mar 2026
+
 **AI data agent reliability tests** \
 *AI Analyst Lab, Shane Butler* \
 Logs, prompts and synthetic data showing fresh ChatGPT and Claude Code sessions choosing different metric definitions for the same data question. \
