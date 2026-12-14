@@ -588,6 +588,10 @@ AKBC 2021. [[Paper](https://openreview.net/forum?id=SlDZ1o8FsJU)] \
 
 ### Confidence 
 
+**Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in LLMs** \
+*Germans Savcisens, Branden Fitelson, Tina Eliassi-Rad* \
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.12407)][[Github](https://github.com/carlomarxdk/argument-strength-at-scale)][[Website](https://savcisens.com/argstr/)] \
+8 Dec 2026
 
 **The Confidence-Competence Gap in Large Language Models: A Cognitive Study** \
 *Aniket Kumar Singh, Suman Devkota, Bishal Lamichhane, Uttam Dhakal, Chandra Dhakal* \
