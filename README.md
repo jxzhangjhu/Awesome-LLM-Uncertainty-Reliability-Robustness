@@ -176,6 +176,11 @@ COLLING 2022. [[Website](https://sites.google.com/view/uncertainty-nlp)]
 
 ## Evaluation & Survey
 
+**PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews** \
+*Dingjie Song, Zhiling Yan, Ziqian Zhang, Yuxuan Zhang, Lichao Sun* \
+arXiv 2026. [[Paper](https://arxiv.org/abs/2610.21046)][[Github](https://github.com/OpenLAIR/PremiseCheck)] \
+15 Oct 2026
+
 **AI data agent reliability tests** \
 *AI Analyst Lab, Shane Butler* \
 Logs, prompts and synthetic data showing fresh ChatGPT and Claude Code sessions choosing different metric definitions for the same data question. \
