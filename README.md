@@ -432,6 +432,8 @@ April 2025
 
 ### Calibration
 
+**ConfidenceBench: Evaluating Confidence Calibration in Large Language Models** *Matthew ffrench-Constant, Daniel Yang, Xinmeng Huang, Sanyam Kapoor* EIML Workshop @ ICML 2026. [[Paper](https://arxiv.org/abs/2607.20526)] [[Code](https://github.com/mattffc/confidencebench)] [[Leaderboard](https://confidencebench.com)] Jul 2026
+
 **Fabrication on absent fields: a pre-registered six-arm document-extraction bake-off** \
 *Velrim* \
 Zenodo 2026. [[Article](https://velrim.com/research/fabrication-on-absent-fields)] [[Code](https://github.com/velrimhq/velrim-eval)] [[DOI](https://doi.org/10.5281/zenodo.22233430)] \
