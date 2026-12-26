@@ -176,6 +176,17 @@ COLLING 2022. [[Website](https://sites.google.com/view/uncertainty-nlp)]
 
 ## Evaluation & Survey
 
+**A Taxonomy of Epistemic Failure Modes in Large Language Models** \
+*Rolando Bosch* \
+Defines seven recurring failure modes in evidence handling, confidence, and instruction following, with examples from controlled LLM experiments. \
+Preprint 2026. [[Paper](https://doi.org/10.5281/zenodo.19042468)] \
+15 Mar 2026
+
+**PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews** \
+*Dingjie Song, Zhiling Yan, Ziqian Zhang, Yuxuan Zhang, Lichao Sun* \
+arXiv 2026. [[Paper](https://arxiv.org/abs/2610.21046)][[Github](https://github.com/OpenLAIR/PremiseCheck)] \
+15 Oct 2026
+
 **AI data agent reliability tests** \
 *AI Analyst Lab, Shane Butler* \
 Logs, prompts and synthetic data showing fresh ChatGPT and Claude Code sessions choosing different metric definitions for the same data question. \
@@ -271,6 +282,11 @@ ACL 2020. [[Paper](https://arxiv.org/abs/2005.04118)][[Github](https://github.co
 ## Uncertainty
 
 ### Uncertainty Estimation
+
+**Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care** \
+*Shreyas Rajesh, Kartik Sharma, Tonmoy Monsoor, Mehmet Yigit Turali, Richard Idro, Juliana Kayaga, Robert Sebunya, Tracy Tushabe Namata, Jessica Nichole Pasqua, Vwani Roychowdhury, Rajarshi Mazumder* \
+NeurIPS 2026. [[Paper](https://arxiv.org/abs/2606.31036)] [[Github](https://github.com/roychowdhuryresearch/Manana)] [[Project](https://roychowdhuryresearch.github.io/MANANA_Project_Page/)] \
+30 Jun 2026
 
 **Efficient Self-Evaluation for Diffusion Language Models via Sequence Regeneration** \
 *Linhao Zhong, Linyu Wu, Wen Wang, Yuling Xi, Chenchen Jing, Jiaheng Zhang, Hao Chen, Chunhua Shen* \
@@ -432,6 +448,11 @@ April 2025
 
 ### Calibration
 
+**ConfidenceBench: Evaluating Confidence Calibration in Large Language Models** \
+*Matthew ffrench-Constant, Daniel Yang, Xinmeng Huang, Sanyam Kapoor* \
+EIML Workshop @ ICML 2026. [[Paper](https://arxiv.org/abs/2607.20526)] [[Code](https://github.com/mattffc/confidencebench)] [[Leaderboard](https://confidencebench.com)] \
+Jul 2026
+
 **Fabrication on absent fields: a pre-registered six-arm document-extraction bake-off** \
 *Velrim* \
 Zenodo 2026. [[Article](https://velrim.com/research/fabrication-on-absent-fields)] [[Code](https://github.com/velrimhq/velrim-eval)] [[DOI](https://doi.org/10.5281/zenodo.22233430)] \
@@ -589,6 +610,10 @@ AKBC 2021. [[Paper](https://openreview.net/forum?id=SlDZ1o8FsJU)] \
 ### Confidence 
 
 
+**Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in LLMs** \
+*Germans Savcisens, Branden Fitelson, Tina Eliassi-Rad* \
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.12407)][[Github](https://github.com/carlomarxdk/argument-strength-at-scale)][[Website](https://savcisens.com/argstr/)] \
+8 Dec 2026
 **The Confidence-Competence Gap in Large Language Models: A Cognitive Study** \
 *Aniket Kumar Singh, Suman Devkota, Bishal Lamichhane, Uttam Dhakal, Chandra Dhakal* \
 arXiv 2023. [[Paper](https://arxiv.org/abs/2309.16145)] \
@@ -878,6 +903,11 @@ NeurIPS 2022 ML Safety Workshop. [[Paper](https://arxiv.org/abs/2211.05853)] \
 10 Nov 2022 
 
 ### Reasoning 
+
+**Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review** \
+*Zihan Chen, Di Mu* \
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.32959)] \
+20 Dec 2026
 
 **REFINER: Reasoning Feedback on Intermediate Representations** \
 *Debjit Paul, Mete Ismayilzada, Maxime Peyrard, Beatriz Borges, Antoine Bosselut, Robert West, Boi Faltings* \
@@ -1189,10 +1219,20 @@ arXiv 2026. [[Paper](https://arxiv.org/abs/2603.23509)][[Github](https://github.
 ICLR 2025. [[Paper](https://openreview.net/pdf?id=txoJvjfI9w)][[Github](https://github.com/ChanLiang/PEARL)] \
 27 Feb 2025
 
+**UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models** \
+*Huawei Lin, Yingjie Lao, Tony Geng, Tan Yu, Weijie Zhao* \
+Findings of AACL-IJCNLP 2026. [[Paper](https://arxiv.org/abs/2502.13141)][[Github](https://github.com/huawei-lin/UniGuardian)] \
+18 Feb 2025
+
 **Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models** \
 *Haoyu Liang, Youran Sun, Yunfeng Cai, Jun Zhu, Bo Zhang* \
 arXiv 2025. [[Paper](https://arxiv.org/abs/2501.18280)] \
 23 Jan 2025
+
+**Adversarial Math Word Problem Generation** \
+*Roy Xie, Chengxuan Huang, Junlin Wang, Bhuwan Dhingra* \
+EMNLP 2024 Findings. [[Paper](https://aclanthology.org/2024.findings-emnlp.292/)][[arXiv](https://arxiv.org/abs/2402.17916)][[Github](https://github.com/ruoyuxie/adversarial_mwps_generation)] \
+27 Feb 2024
 
 **Adversarial Attacks on LLMs** \
 *Lilian Weng*
