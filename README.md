@@ -879,6 +879,11 @@ NeurIPS 2022 ML Safety Workshop. [[Paper](https://arxiv.org/abs/2211.05853)] \
 
 ### Reasoning 
 
+**Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review** \
+*Zihan Chen, Di Mu* \
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.32959)] \
+20 Dec 2026
+
 **REFINER: Reasoning Feedback on Intermediate Representations** \
 *Debjit Paul, Mete Ismayilzada, Maxime Peyrard, Beatriz Borges, Antoine Bosselut, Robert West, Boi Faltings* \
 arXiv 2023. [[Paper](https://arxiv.org/abs/2304.01904)] \
