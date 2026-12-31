@@ -156,6 +156,11 @@ arXiv 2023. [[Paper](https://cdn.openai.com/papers/gpt-4-system-card.pdf)] [[Git
 15 Mar 2023 
 
  
+
+**A-RSI: Audit-Style Research Deliverables for AI Reliability (审计式研究交付)** \
+*Lanyuejie* \
+Technical report: traceable evidence, refusal, and rollback as acceptance criteria for AI reliability claims, with evidence cards and engineering provenance. [[Report](https://github.com/johboby/a-rsi-deliverables)] \
+2026
 ## Tutorial 
 
 **Uncertainty Estimation for Natural Language Processing** \
