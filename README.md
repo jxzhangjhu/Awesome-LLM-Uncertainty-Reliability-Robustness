@@ -558,6 +558,11 @@ EMNLP 2020. [[Paper](https://arxiv.org/abs/2003.07892)][[Github](https://github.
 
 ### Ambiguity 
 
+**Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions** \
+*Zihan Chen, Di Zhu, Zixuan Li, Lei Nico Zheng* \
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.49042)][[Github](https://github.com/ZihanChen1995/asking-or-confirming)] \
+30 Dec 2026
+
 **Tree of Clarifications: Answering Ambiguous Questions with Retrieval-Augmented Large Language Models** \
 *Gangwoo Kim, Sungdong Kim, Byeongguk Jeon, Joonsuk Park, Jaewoo Kang* \
 EMNLP 2023. [[Paper](https://arxiv.org/abs/2310.14696)][[Github](https://github.com/gankim/tree-of-clarifications)] \
